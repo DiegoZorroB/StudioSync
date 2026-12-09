@@ -1,0 +1,139 @@
+/* ==========================================================================
+   ESTILOS DE VISTAS INTERNAS (ESTUDIOS Y SESIONES) - IDENTIDAD FIGMA
+   ========================================================================== */
+
+.module-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.module-title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--texto-principal);
+}
+
+/* Tarjetas KPI superiores */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.kpi-card {
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-base);
+  border-radius: var(--radius-card);
+  padding: 1.35rem 1.5rem;
+  box-shadow: var(--shadow-card);
+}
+
+.kpi-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-secundario-alt);
+  margin-bottom: 0.45rem;
+}
+
+.kpi-value {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.kpi-value.turquesa {
+  color: var(--miku-turquesa-oscuro);
+}
+
+.kpi-value.amarillo {
+  color: #ca8a04;
+}
+
+.kpi-value.rosa {
+  color: var(--miku-rosa);
+}
+
+/* Contenedor de tabla */
+.module-card {
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-base);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: 1.5rem;
+}
+
+.figma-table th {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-secundario-alt);
+  border-bottom: 1px solid var(--borde-base);
+  padding: 0.85rem 0.75rem;
+}
+
+.figma-table td {
+  padding: 1rem 0.75rem;
+  border-bottom: 1px solid #eef3f3;
+  color: var(--texto-principal);
+  font-size: 0.92rem;
+}
+
+/* Badges de estado con punto */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.status-disponible,
+.status-completada {
+  background-color: var(--estado-disp-bg);
+  color: var(--estado-disp-text);
+}
+
+.status-mantenimiento {
+  background-color: var(--estado-mant-bg);
+  color: var(--estado-mant-text);
+}
+
+.status-inactivo {
+  background-color: var(--estado-inac-bg);
+  color: var(--estado-inac-text);
+}
+
+.status-programada {
+  background-color: var(--estado-prog-bg);
+  color: var(--estado-prog-text);
+}
+
+.status-curso {
+  background-color: var(--miku-turquesa-palido);
+  color: var(--miku-turquesa-oscuro);
+}
+
+.status-cancelada {
+  background-color: var(--estado-canc-bg);
+  color: var(--estado-canc-text);
+}

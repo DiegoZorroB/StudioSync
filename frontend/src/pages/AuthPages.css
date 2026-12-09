@@ -1,0 +1,160 @@
+/* ==========================================================================
+   ESTILOS DE PANTALLAS DE AUTENTICACIÓN - IDENTIDAD FIGMA STUDIOSYNC
+   ========================================================================== */
+
+.auth-page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: linear-gradient(
+    135deg,
+    #d7f3f1 0%,
+    #eeeeee 48%,
+    #f9dfec 100%
+  );
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-base);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(24, 28, 29, 0.08);
+  padding: 2.5rem 2.25rem;
+}
+
+.auth-brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.auth-logo-img {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.auth-brand-title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--texto-principal);
+}
+
+.auth-brand-title span {
+  color: var(--miku-rosa);
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: var(--texto-secundario-alt);
+  font-size: 0.92rem;
+  margin: 0 0 1.85rem;
+}
+
+.auth-label-upper {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--texto-secundario);
+  margin-bottom: 0.45rem;
+}
+
+.auth-input {
+  border-radius: 10px;
+  border: 1px solid var(--borde-base);
+  background-color: #f4f7f8;
+  padding: 0.7rem 0.95rem;
+  font-size: 0.94rem;
+  color: var(--texto-principal);
+  transition: all 0.2s ease;
+}
+
+.auth-input:focus {
+  background-color: #ffffff;
+  border-color: var(--miku-turquesa);
+  box-shadow: 0 0 0 3px rgba(57, 197, 187, 0.2);
+}
+
+.auth-options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem 0 1.35rem;
+  font-size: 0.86rem;
+}
+
+.auth-remember-label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--texto-secundario);
+  font-weight: 500;
+  cursor: pointer;
+  margin: 0;
+}
+
+.auth-remember-checkbox {
+  accent-color: var(--miku-turquesa-medio);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.auth-link-miku {
+  color: var(--miku-turquesa-oscuro);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.86rem;
+  transition: color 0.15s ease;
+}
+
+.auth-link-miku:hover {
+  color: var(--miku-rosa);
+  text-decoration: underline;
+}
+
+.btn-miku-rosa {
+  width: 100%;
+  background-color: var(--miku-rosa);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.96rem;
+  padding: 0.78rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-miku-rosa:hover:not(:disabled) {
+  background-color: var(--miku-rosa-claro);
+  color: #ffffff;
+}
+
+.btn-miku-rosa:active:not(:disabled) {
+  background-color: var(--miku-rosa-oscuro);
+}
+
+.btn-miku-rosa:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.auth-footer-links {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--texto-secundario-alt);
+}

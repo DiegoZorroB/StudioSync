@@ -1,0 +1,22 @@
+/* Estilos del spinner de verificación de sesión */
+.protected-loader-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-app);
+  gap: 1rem;
+}
+
+.protected-spinner {
+  width: 2.75rem;
+  height: 2.75rem;
+  color: var(--miku-primary);
+}
+
+.protected-loader-text {
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 0;
+}

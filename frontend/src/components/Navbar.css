@@ -1,0 +1,248 @@
+/* ==========================================================================
+   SIDEBAR / NAVBAR RESPONSIVO CLARO - IDENTIDAD EXACTA FIGMA STUDIOSYNC
+   ========================================================================== */
+
+.mobile-topbar {
+  display: none;
+}
+
+.sidebar-backdrop {
+  display: none;
+}
+
+.app-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--sidebar-width);
+  background-color: var(--bg-sidebar);
+  color: var(--texto-principal);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.35rem 0.9rem;
+  z-index: 1040;
+  transition: transform 0.28s ease;
+  border-right: 1px solid var(--borde-base);
+}
+
+/* Marca StudioSync */
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.25rem 0.4rem 1.25rem;
+  border-bottom: 1px solid var(--borde-base);
+  text-decoration: none;
+}
+
+.sidebar-logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--texto-principal);
+}
+
+.brand-title span {
+  color: var(--miku-rosa);
+}
+
+/* Navegación principal */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 1.25rem;
+}
+
+/* Estado apagado (inactivo): texto gris y borde transparente */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.72rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  color: var(--texto-secundario-alt);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  transition: all 0.18s ease;
+}
+
+.sidebar-link-icon {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.sidebar-link:hover:not(.active) {
+  background-color: rgba(57, 197, 187, 0.08);
+  color: var(--texto-principal);
+}
+
+/* Estado encendido (activo): fondo turquesa suave, borde fino y texto turquesa oscuro */
+.sidebar-link.active {
+  background-color: rgba(57, 197, 187, 0.18);
+  border: 1px solid #96dcd6;
+  color: var(--miku-turquesa-oscuro);
+  font-weight: 600;
+}
+
+/* Pie del Sidebar: Perfil de usuario y Cerrar Sesión */
+.sidebar-footer {
+  border-top: 1px solid var(--borde-base);
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.user-profile-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.55rem 0.65rem;
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-base);
+  border-radius: 12px;
+}
+
+.user-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #39c5bb 0%, #e12885 100%);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.user-name-text {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--texto-principal);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.btn-logout {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.62rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--borde-btn-sec);
+  background-color: var(--bg-superficie);
+  color: var(--texto-principal);
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-logout:hover {
+  background-color: var(--miku-rosa);
+  border-color: var(--miku-rosa);
+  color: #ffffff;
+}
+
+.btn-close-mobile {
+  display: none;
+}
+
+/* ==========================================================================
+   MODO MÓVIL Y TABLET (< 992px)
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .mobile-topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--topbar-height);
+    background-color: var(--bg-sidebar);
+    border-bottom: 1px solid var(--borde-base);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.25rem;
+    z-index: 1030;
+  }
+
+  .mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--texto-principal);
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.2rem;
+  }
+
+  .mobile-brand span {
+    color: var(--miku-rosa);
+  }
+
+  .btn-hamburger {
+    background-color: var(--bg-superficie);
+    border: 1px solid var(--borde-base);
+    color: var(--texto-principal);
+    border-radius: 8px;
+    padding: 0.4rem 0.65rem;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(24, 28, 29, 0.45);
+    backdrop-filter: blur(2px);
+    z-index: 1035;
+  }
+
+  .app-sidebar {
+    transform: translateX(-100%);
+  }
+
+  .app-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .btn-close-mobile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: var(--texto-ayuda);
+    font-size: 1.2rem;
+    margin-left: auto;
+    cursor: pointer;
+  }
+}

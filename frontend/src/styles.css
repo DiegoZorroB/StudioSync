@@ -1,0 +1,74 @@
+/* ==========================================================================
+   VARIABLES GLOBALES Y ESTILOS BASE - PALETA HATSUNE MIKU (FIGMA)
+   ========================================================================== */
+
+:root {
+  /* Turquesa Miku */
+  --miku-turquesa: #39c5bb;
+  --miku-turquesa-medio: #2f9b87;
+  --miku-turquesa-claro: #86cecb;
+  --miku-turquesa-palido: #ebf8f7;
+  --miku-turquesa-palido-2: #cbf0ed;
+  --miku-turquesa-oscuro: #137a7f;
+  --miku-turquesa-mas-oscuro: #0f5f63;
+
+  /* Rosa Miku */
+  --miku-rosa: #e12885;
+  --miku-rosa-claro: #e45f9d;
+  --miku-rosa-oscuro: #c81e78;
+
+  /* Neutros */
+  --bg-pagina: #eeeeee;
+  --bg-sidebar: #f7f7f7;
+  --bg-superficie: #ffffff;
+  --borde-base: #d8e2e2;
+  --borde-btn-sec: #bcc8cc;
+  --texto-principal: #181c1d;
+  --texto-secundario: #38453b;
+  --texto-secundario-alt: #5a7273;
+  --texto-ayuda: #889597;
+
+  /* Estados (fuera de paleta Miku para mantener semántica clara) */
+  --estado-disp-bg: #dcfce7;
+  --estado-disp-text: #15803d;
+  --estado-mant-bg: #fef3c7;
+  --estado-mant-text: #b45309;
+  --estado-inac-bg: #fee2e2;
+  --estado-inac-text: #b91c1c;
+  --estado-prog-bg: #dbeafe;
+  --estado-prog-text: #1d4ed8;
+  --estado-comp-bg: #dcfce7;
+  --estado-comp-text: #15803d;
+  --estado-canc-bg: #f1f5f9;
+  --estado-canc-text: #475569;
+
+  /* Tipografías */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Dimensiones */
+  --sidebar-width: 250px;
+  --topbar-height: 62px;
+  --radius-card: 16px;
+  --radius-btn: 10px;
+  --shadow-card: 0 4px 20px rgba(24, 28, 29, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--bg-pagina);
+  color: var(--texto-principal);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
