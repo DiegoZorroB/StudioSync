@@ -69,7 +69,7 @@ export default function ForgotPasswordPage() {
               id="forgotEmail"
               type="email"
               className="form-control auth-input"
-              placeholder="productor@studiosync.com"
+              placeholder="correo@dominio.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required

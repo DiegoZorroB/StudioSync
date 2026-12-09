@@ -106,7 +106,7 @@ export default function RegisterPage() {
               id="regNombre"
               type="text"
               className="form-control auth-input"
-              placeholder="Ej. Diego Barreto"
+              placeholder="Ej. Nicold Molina :P"
               value={nombre}
               onChange={(e) => setNombre(e.target.value)}
               required
