@@ -4,7 +4,6 @@
 
 .module-header {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
@@ -16,6 +15,7 @@
   font-size: 1.75rem;
   font-weight: 700;
   margin: 0;
+  width: auto;
   color: var(--texto-principal);
 }
 
@@ -138,15 +138,22 @@
   color: var(--estado-canc-text);
 }
 
-/* Botón principal (+ Nueva Sesión) */
+/* Botón principal (Nueva Sesión) */
+.module-header .btn-miku-rosa,
 .btn-miku-rosa {
+  width: auto;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background-color: var(--miku-rosa, #e61e78);
   color: #ffffff;
   border: none;
   border-radius: 8px;
-  padding: 0.6rem 1.15rem;
+  padding: 0.6rem 1.25rem;
   font-weight: 600;
   font-size: 0.9rem;
+  cursor: pointer;
   transition: opacity 0.2s ease, transform 0.1s ease;
 }
 
