@@ -137,3 +137,301 @@
   background-color: var(--estado-canc-bg);
   color: var(--estado-canc-text);
 }
+
+/* Botón principal (+ Nueva Sesión) */
+.btn-miku-rosa {
+  background-color: var(--miku-rosa, #e61e78);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.15rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn-miku-rosa:hover {
+  opacity: 0.92;
+  color: #ffffff;
+}
+
+/* Barra de filtros */
+.filters-bar {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr auto;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .filters-bar {
+    grid-template-columns: 1fr;
+  }
+}
+
+.filter-control {
+  background-color: var(--bg-superficie, #ffffff);
+  border: 1px solid var(--borde-base, #dce5e5);
+  border-radius: 8px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.88rem;
+  color: var(--texto-principal);
+}
+
+.btn-limpiar-filtros {
+  background-color: #eef2f2;
+  border: 1px solid var(--borde-base, #dce5e5);
+  border-radius: 8px;
+  padding: 0.55rem 1.1rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--texto-principal);
+}
+
+.btn-limpiar-filtros:hover {
+  background-color: #e2e8e8;
+}
+
+/* Texto magenta para estudio en tabla y botones de acción */
+.estudio-link-rosa {
+  color: var(--miku-rosa, #e61e78);
+  font-weight: 600;
+}
+
+.acciones-group {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: nowrap;
+}
+
+.btn-accion {
+  border: none;
+  border-radius: 6px;
+  padding: 0.32rem 0.68rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-accion-editar {
+  background-color: var(--miku-turquesa-oscuro, #007978);
+  color: #ffffff;
+}
+
+.btn-accion-cancelar {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.btn-accion-eliminar {
+  background-color: #fbcfe8;
+  color: #be185d;
+}
+
+/* Modal personalizado estilo Figma */
+.figma-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  padding: 1rem;
+}
+
+.figma-modal-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 480px;
+  padding: 1.75rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+.figma-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.figma-modal-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--texto-secundario-alt, #64748b);
+  margin-bottom: 0.35rem;
+}
+
+.figma-modal-input {
+  width: 100%;
+  background-color: #f3f5f6;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.9rem;
+}
+
+.costo-preview-box {
+  background-color: #f3f5f6;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+/* Botón principal (+ Nueva Sesión) */
+.btn-miku-rosa {
+  background-color: var(--miku-rosa, #e61e78);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.15rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn-miku-rosa:hover {
+  opacity: 0.92;
+  color: #ffffff;
+}
+
+/* Barra de filtros */
+.filters-bar {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr auto;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .filters-bar {
+    grid-template-columns: 1fr;
+  }
+}
+
+.filter-control {
+  background-color: var(--bg-superficie, #ffffff);
+  border: 1px solid var(--borde-base, #dce5e5);
+  border-radius: 8px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.88rem;
+  color: var(--texto-principal);
+}
+
+.btn-limpiar-filtros {
+  background-color: #eef2f2;
+  border: 1px solid var(--borde-base, #dce5e5);
+  border-radius: 8px;
+  padding: 0.55rem 1.1rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--texto-principal);
+}
+
+.btn-limpiar-filtros:hover {
+  background-color: #e2e8e8;
+}
+
+/* Texto magenta para estudio en tabla y botones de acción */
+.estudio-link-rosa {
+  color: var(--miku-rosa, #e61e78);
+  font-weight: 600;
+}
+
+.acciones-group {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: nowrap;
+}
+
+.btn-accion {
+  border: none;
+  border-radius: 6px;
+  padding: 0.32rem 0.68rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-accion-editar {
+  background-color: var(--miku-turquesa-oscuro, #007978);
+  color: #ffffff;
+}
+
+.btn-accion-cancelar {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.btn-accion-eliminar {
+  background-color: #fbcfe8;
+  color: #be185d;
+}
+
+/* Modal personalizado estilo Figma */
+.figma-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  padding: 1rem;
+}
+
+.figma-modal-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 480px;
+  padding: 1.75rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+.figma-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.figma-modal-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--texto-secundario-alt, #64748b);
+  margin-bottom: 0.35rem;
+}
+
+.figma-modal-input {
+  width: 100%;
+  background-color: #f3f5f6;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.9rem;
+}
+
+.costo-preview-box {
+  background-color: #f3f5f6;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
