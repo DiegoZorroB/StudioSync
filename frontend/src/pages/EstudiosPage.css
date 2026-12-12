@@ -1,0 +1,445 @@
+/* ==========================================================================
+   ESTILOS DE GESTIÓN DE ESTUDIOS DE GRABACIÓN - IDENTIDAD FIGMA
+   ========================================================================== */
+
+.estudios-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.estudios-title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--texto-principal);
+}
+
+/* Botón principal rosa Miku (+ Nuevo Estudio) */
+.btn-nuevo-estudio {
+  background-color: var(--miku-rosa);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-btn);
+  padding: 0.68rem 1.25rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(225, 40, 133, 0.25);
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-nuevo-estudio:hover {
+  background-color: var(--miku-rosa-claro);
+}
+
+.btn-nuevo-estudio:active {
+  background-color: var(--miku-rosa-oscuro);
+}
+
+/* Tarjetas KPI */
+.estudios-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.estudios-kpi-card {
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-base);
+  border-radius: var(--radius-card);
+  padding: 1.35rem 1.5rem;
+  box-shadow: var(--shadow-card);
+}
+
+.estudios-kpi-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-secundario-alt);
+  margin-bottom: 0.45rem;
+}
+
+.estudios-kpi-value {
+  font-family: var(--font-display);
+  font-size: 2.05rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.estudios-kpi-value.turquesa {
+  color: var(--miku-turquesa-oscuro);
+}
+
+.estudios-kpi-value.verde {
+  color: #15803d;
+}
+
+/* Barra de filtros */
+.estudios-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.estudios-search-input {
+  flex: 1;
+  min-width: 240px;
+  max-width: 380px;
+  border-radius: 10px;
+  border: 1px solid var(--borde-base);
+  background-color: var(--bg-superficie);
+  padding: 0.62rem 0.95rem;
+  font-size: 0.92rem;
+  color: var(--texto-principal);
+}
+
+.estudios-search-input:focus {
+  outline: none;
+  border-color: var(--miku-turquesa);
+  box-shadow: 0 0 0 3px rgba(57, 197, 187, 0.2);
+}
+
+.estudios-filter-select {
+  min-width: 190px;
+  border-radius: 10px;
+  border: 1px solid var(--borde-base);
+  background-color: var(--bg-superficie);
+  padding: 0.62rem 0.9rem;
+  font-size: 0.92rem;
+  color: var(--texto-principal);
+  cursor: pointer;
+}
+
+.estudios-filter-select:focus {
+  outline: none;
+  border-color: var(--miku-turquesa);
+  box-shadow: 0 0 0 3px rgba(57, 197, 187, 0.2);
+}
+
+/* Contenedor de tabla responsiva */
+.estudios-table-card {
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-base);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: 1.25rem 1.5rem;
+}
+
+.estudios-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.estudios-table th {
+  font-size: 0.73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-secundario-alt);
+  border-bottom: 1px solid var(--borde-base);
+  padding: 0.85rem 0.75rem;
+  white-space: nowrap;
+}
+
+.estudios-table td {
+  padding: 0.95rem 0.75rem;
+  border-bottom: 1px solid #eef3f3;
+  color: var(--texto-principal);
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+
+.estudios-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.estudios-table tbody tr:hover {
+  background-color: #fafcfc;
+}
+
+/* Badges de estado */
+.estudio-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.estudio-badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.badge-disponible {
+  background-color: var(--estado-disp-bg);
+  color: var(--estado-disp-text);
+}
+
+.badge-ocupado {
+  background-color: #fce7f3;
+  color: #be185d;
+}
+
+.badge-mantenimiento {
+  background-color: var(--estado-mant-bg);
+  color: var(--estado-mant-text);
+}
+
+.badge-inactivo {
+  background-color: var(--estado-inac-bg);
+  color: var(--estado-inac-text);
+}
+
+/* Botones de acción por fila (Ver, Editar, Eliminar) */
+.acciones-grupo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  white-space: nowrap;
+}
+
+.btn-accion {
+  border-radius: 8px;
+  padding: 0.38rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.btn-accion-ver {
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-btn-sec);
+  color: var(--texto-principal);
+}
+
+.btn-accion-ver:hover {
+  background-color: #f1f5f9;
+}
+
+.btn-accion-editar {
+  background-color: var(--miku-turquesa-oscuro);
+  border: 1px solid var(--miku-turquesa-oscuro);
+  color: #ffffff;
+}
+
+.btn-accion-editar:hover {
+  background-color: var(--miku-turquesa-mas-oscuro);
+}
+
+.btn-accion-eliminar {
+  background-color: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.btn-accion-eliminar:hover {
+  background-color: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
+/* Modales personalizados estilo Figma */
+.studiosync-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(24, 28, 29, 0.52);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 1060;
+}
+
+.studiosync-modal {
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--bg-superficie);
+  border: 1px solid var(--borde-base);
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(24, 28, 29, 0.18);
+  padding: 1.75rem;
+  animation: modalFadeIn 0.18s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.studiosync-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.studiosync-modal-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--texto-principal);
+}
+
+.studiosync-modal-close {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  color: var(--texto-ayuda);
+  cursor: pointer;
+  padding: 0.2rem 0.4rem;
+}
+
+.studiosync-modal-close:hover {
+  color: var(--texto-principal);
+}
+
+.modal-field-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-secundario);
+  margin-bottom: 0.4rem;
+}
+
+.modal-field-input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--borde-base);
+  background-color: #f4f7f8;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.93rem;
+  color: var(--texto-principal);
+}
+
+.modal-field-input:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: var(--miku-turquesa);
+  box-shadow: 0 0 0 3px rgba(57, 197, 187, 0.2);
+}
+
+/* Fila de detalle en Modal Ver */
+.detalle-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.detalle-fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid #eef3f3;
+  font-size: 0.92rem;
+}
+
+.detalle-clave {
+  color: var(--texto-secundario-alt);
+  font-weight: 500;
+}
+
+.detalle-valor {
+  color: var(--texto-principal);
+  font-weight: 600;
+}
+
+/* Pie de botones de modal */
+.studiosync-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.btn-modal-cancelar {
+  background-color: #f1f5f9;
+  border: 1px solid var(--borde-base);
+  color: var(--texto-secundario);
+  border-radius: 10px;
+  padding: 0.6rem 1.15rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-modal-cancelar:hover {
+  background-color: #e2e8f0;
+}
+
+.btn-modal-guardar {
+  background-color: var(--miku-rosa);
+  border: none;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 0.6rem 1.25rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-modal-guardar:hover:not(:disabled) {
+  background-color: var(--miku-rosa-claro);
+}
+
+.btn-modal-eliminar-confirm {
+  background-color: #dc2626;
+  border: none;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 0.6rem 1.25rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-modal-eliminar-confirm:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
+
+/* Notificación Toast flotante */
+.studiosync-toast {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  background-color: #0f766e;
+  color: #ffffff;
+  padding: 0.85rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(15, 118, 110, 0.3);
+  font-weight: 600;
+  font-size: 0.9rem;
+  z-index: 1080;
+  animation: modalFadeIn 0.2s ease-out;
+}
